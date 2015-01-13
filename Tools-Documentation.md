@@ -6,4 +6,4 @@ Paragraph
 
 ## Installation
 
-[Sun](www.sun.com)
+[Sun](http://www.sun.com)
